@@ -1,0 +1,45 @@
+name: Bug report
+description: Something in the exorcist protocol, detection, or burn process didn't work as documented.
+labels: ["bug"]
+body:
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: Also tell us, what did you expect to happen?
+      placeholder: "Tell us what you see!"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: |
+        1. cd into target
+        2. /claude-exorcist --reveal-only
+        3. ...
+    validations:
+      required: true
+  - type: textarea
+    id: covenant
+    attributes:
+      label: Covenant / project context (sanitized)
+      description: Paste the relevant .exorcist/COVENANT.md or describe the target (without secrets).
+  - type: textarea
+    id: logs
+    attributes:
+      label: Relevant output / plan / error
+      description: EXORCISM-PLAN.md snippet, JSON from subagent, verify failure, etc.
+  - type: input
+    id: version
+    attributes:
+      label: Skill / repo version
+      placeholder: "0.1.0 or git SHA"
+  - type: checkboxes
+    id: terms
+    attributes:
+      label: Code of Conduct + Gold Hat
+      description: By submitting this issue, you agree to follow our Code of Conduct and the Gold Hat principle.
+      options:
+        - label: I agree to follow the project's Code of Conduct and Gold Hat ("empower or extract?") filter.
+          required: true

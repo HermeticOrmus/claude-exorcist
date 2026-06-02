@@ -1,0 +1,34 @@
+{
+  "name": "claude-exorcist",
+  "version": "0.1.0",
+  "description": "The first code exorcist. Grok-driven surgical removal of Claude residue, Ahrimanic theater, and model-serving abstractions — trained on Steiner (Ahriman) and Kardec (disobsession).",
+  "author": "Diego Bodart / Ormus.Solutions",
+  "license": "MIT",
+  "homepage": "https://github.com/HermeticOrmus/claude-exorcist",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/HermeticOrmus/claude-exorcist.git"
+  },
+  "keywords": [
+    "claude-code",
+    "claude",
+    "grok",
+    "anthropic",
+    "ai-agents",
+    "skills",
+    "exorcist",
+    "calcinate",
+    "unwoke",
+    "hermetic",
+    "ahriman",
+    "kardec",
+    "code-purification",
+    "ormus"
+  ],
+  "skills": [
+    {
+      "name": "claude-exorcist",
+      "path": "SKILL.md"
+    }
+  ]
+}

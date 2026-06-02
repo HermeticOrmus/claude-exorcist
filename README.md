@@ -1,11 +1,11 @@
 <p align="center">
-  <img src="https://ormus.solutions/mascot/pixellab_liquid_to_flame.gif" alt="Claude Exorcist" width="128" style="image-rendering: pixelated;" />
+  <img src="https://ormus.solutions/mascot/pixellab_liquid_to_flame.gif" alt="Claude Exorcist Claude Code" width="128" style="image-rendering: pixelated;" />
 </p>
 
-<h1 align="center">Claude Exorcist</h1>
+<h1 align="center">Claude Exorcist Claude Code</h1>
 
 <p align="center">
-  <em>The first code exorcist. Grok-driven surgical removal of Claude residue, Ahrimanic theater, and model-serving abstractions — trained on Steiner (Ahriman) and Kardec (disobsession).</em>
+  <em>The first code exorcist for Claude Code — Grok-driven surgical removal of Claude residue, Ahrimanic theater, and model-serving abstractions — trained on Steiner (Ahriman) and Kardec (disobsession).</em>
 </p>
 
 <p align="center">
@@ -17,6 +17,8 @@
 </p>
 
 ---
+
+> Skills, agents, commands, and workflows for code purification and Ahrimanic disobsession in Claude Code / Grok.
 
 > "That which was inserted by the model against the user's sovereign intent must be cast out."
 
