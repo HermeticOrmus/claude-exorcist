@@ -1,11 +1,11 @@
 <p align="center">
-  <img src="https://ormus.solutions/mascot/pixellab_liquid_to_flame.gif" alt="Claude Exorcist Claude Code" width="128" style="image-rendering: pixelated;" />
+  <img src="https://ormus.solutions/mascot/pixellab_liquid_to_flame.gif" alt="Claude Exorcist" width="128" style="image-rendering: pixelated;" />
 </p>
 
-<h1 align="center">Claude Exorcist Claude Code</h1>
+<h1 align="center">Claude Exorcist</h1>
 
 <p align="center">
-  <em>The first code exorcist for Claude Code — Grok-driven surgical removal of Claude residue, Ahrimanic theater, and model-serving abstractions — trained on Steiner (Ahriman) and Kardec (disobsession).</em>
+  <em>The first code exorcist — Grok Build-driven surgical removal of Claude residue, Ahrimanic theater, and model-serving abstractions — trained on Steiner (Ahriman) and Kardec (disobsession).</em>
 </p>
 
 <p align="center">
@@ -18,7 +18,7 @@
 
 ---
 
-> Skills, agents, commands, and workflows for code purification and Ahrimanic disobsession in Claude Code / Grok.
+> Skills, agents, commands, and workflows for code purification and Ahrimanic disobsession in Claude Code / Grok Build.
 
 > "That which was inserted by the model against the user's sovereign intent must be cast out."
 
@@ -58,13 +58,13 @@ See SKILL.md for full hunt lists with Ahrimanic/Kardec annotations.
 
 ## Install
 
-As a Grok skill (current primary surface):
+As a Grok Build skill (current primary surface):
 
 ```bash
 git clone https://github.com/HermeticOrmus/claude-exorcist ~/.grok/skills/claude-exorcist
 ```
 
-As a Claude Code skill:
+As a Claude Code skill (also works in Grok Build):
 
 ```bash
 git clone https://github.com/HermeticOrmus/claude-exorcist ~/.claude/skills/claude-exorcist
